@@ -1,0 +1,29 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Penurunan Operator Tangga Fermion"
+  sidebar:
+    style: "docked"
+    search: false
+    contents:
+      - text: "Solusi Persamaan Dirac (Ansatz Gelombang Datar)"
+        href: solusi_persamaan_dirac_ansatz.qmd
+      - text: "Solusi Persamaan Dirac (Fourier)"
+        href: solusi_persamaan_dirac_fourier.qmd
+      - text: "Jalur 1: Basis Okupasi & Jordan-Wigner"
+        href: jalur1_okupasi_jordan_wigner.qmd
+      - text: "Jalur 2: Kuantisasi Kanonik Medan Dirac (QFT)"
+        href: jalur2_kanonik_dirac_qft.qmd
+      - text: "Distribusi Fermi-Dirac"
+        href: distribusi_fermi_dirac.qmd
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    toc-depth: 3
+    number-sections: true
+    embed-resources: true
+    html-math-method: mathjax
