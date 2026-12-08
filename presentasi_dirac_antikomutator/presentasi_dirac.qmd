@@ -1,6 +1,6 @@
 ---
-title: "Dari Medan Klein-Gordon ke Medan Dirac"
-subtitle: "Mengapa Spin-1/2 Memaksa Aljabar Antikomutator & Distribusi Fermi-Dirac?"
+title: "Solusi Medan Dirac serta Operator Tangga"
+subtitle: "Alief Hisyam"
 lang: id
 format:
   revealjs:
