@@ -30,9 +30,9 @@ $$
 n_i(n_i - 1) = 0 \implies n_i = 0 \text{ atau } n_i = 1
 $$
 
-*(Dalam representasi Pauli Jordan-Wigner, $\hat{n}_i = \frac{1}{2}(\hat{I} - \hat{\sigma}_z^{(i)})$, yang juga langsung memperlihatkan spektrum nilai eigen hanya $\{0, 1\}$.)*
+*(Dalam representasi Pauli Jordan-Wigner,* $\hat{n}_i = \frac{1}{2}(\hat{I} - \hat{\sigma}_z^{(i)})$, yang juga langsung memperlihatkan spektrum nilai eigen hanya $\{0, 1\}$.)
 
----
+------------------------------------------------------------------------
 
 ## Penurunan Distribusi Statistik Fermi-Dirac
 
